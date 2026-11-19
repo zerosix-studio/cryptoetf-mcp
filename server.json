@@ -6,12 +6,12 @@
     "url": "https://github.com/zerosix-studio/cryptoetf-mcp",
     "source": "github"
   },
-  "version": "1.0.13",
+  "version": "1.0.14",
   "websiteUrl": "https://cryptoetf.today/en/api",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.cryptoetf.today/api/mcp"
+      "url": "https://mcp.cryptoetf.today/mcp"
     }
   ],
   "packages": [
@@ -19,7 +19,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@zerosix-studio/cryptoetf-mcp",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "transport": {
         "type": "stdio"
       }

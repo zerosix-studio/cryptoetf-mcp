@@ -18,7 +18,7 @@ aggregator, so the numbers are computed from each issuer's fund pages.
 client that speaks remote MCP can reach it directly:
 
 ```
-https://mcp.cryptoetf.today/api/mcp     Streamable HTTP · JSON-RPC 2.0
+https://mcp.cryptoetf.today/mcp     Streamable HTTP · JSON-RPC 2.0
 ```
 
 No API key, no account — the endpoint is open.
@@ -28,7 +28,7 @@ No API key, no account — the endpoint is open.
 **Claude Code** — one command, no restart:
 
 ```bash
-claude mcp add --transport http cryptoetf https://mcp.cryptoetf.today/api/mcp
+claude mcp add --transport http cryptoetf https://mcp.cryptoetf.today/mcp
 ```
 
 **Cursor** — `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
@@ -36,7 +36,7 @@ claude mcp add --transport http cryptoetf https://mcp.cryptoetf.today/api/mcp
 ```json
 {
   "mcpServers": {
-    "cryptoetf": { "url": "https://mcp.cryptoetf.today/api/mcp" }
+    "cryptoetf": { "url": "https://mcp.cryptoetf.today/mcp" }
   }
 }
 ```
@@ -91,7 +91,7 @@ History reaches back 30 days, in the tools and in the
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `CRYPTOETF_MCP_URL` | `https://mcp.cryptoetf.today/api/mcp` | Point the bridge at another endpoint |
+| `CRYPTOETF_MCP_URL` | `https://mcp.cryptoetf.today/mcp` | Point the bridge at another endpoint |
 | `CRYPTOETF_API_KEY` | — | Sent as `Authorization: Bearer …` when set; the public endpoint does not need it |
 
 Requires Node.js 18 or newer.
@@ -109,7 +109,7 @@ informational — this is market data, not investment advice.
 Full policy: [cryptoetf.today/en/privacy](https://cryptoetf.today/en/privacy).
 
 **What is collected.** The bridge forwards your JSON-RPC requests to
-`https://mcp.cryptoetf.today/api/mcp` and returns the responses. The only
+`https://mcp.cryptoetf.today/mcp` and returns the responses. The only
 request data that leaves your machine is the tool name and its arguments (an
 asset ticker, at most). Conversation content, files and credentials are never
 read or transmitted.

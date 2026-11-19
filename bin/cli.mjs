@@ -2,7 +2,7 @@
 /**
  * stdio → Streamable HTTP bridge for the cryptoetf.today MCP server.
  *
- * The server itself lives at https://mcp.cryptoetf.today/api/mcp and speaks
+ * The server itself lives at https://mcp.cryptoetf.today/mcp and speaks
  * HTTP, so clients that support the remote transport (Claude Code, Cursor,
  * VS Code) do not need this package — they connect directly. It exists for
  * clients that only speak stdio: those run `npx @zerosix-studio/cryptoetf-mcp`
@@ -13,7 +13,7 @@
  */
 
 const ENDPOINT =
-  process.env.CRYPTOETF_MCP_URL ?? 'https://mcp.cryptoetf.today/api/mcp';
+  process.env.CRYPTOETF_MCP_URL ?? 'https://mcp.cryptoetf.today/mcp';
 
 /** Only needed if the endpoint is locked down; the public one works without it. */
 const API_KEY = process.env.CRYPTOETF_API_KEY ?? '';
