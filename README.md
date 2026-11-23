@@ -6,7 +6,8 @@
 
 The [Model Context Protocol](https://modelcontextprotocol.io) surface of
 [cryptoetf.today](https://cryptoetf.today): daily net flows for every US-listed
-spot crypto ETF complex and every fund in it, fund AUM, the CEFI sentiment index and live coin prices — for
+spot crypto ETF complex and every fund in it, fund AUM, the CEFI sentiment index, live coin prices,
+stablecoins and tokenized real-world assets (treasuries, gold, stocks, credit) — for
 Claude, Cursor, Codex, Gemini CLI and any other MCP-capable agent.
 
 Sixteen assets: **BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB,
@@ -68,6 +69,7 @@ endpoint.
 | `get_fund_flows` | The same 30 days for one asset, fund by fund (IBIT, FBTC, ETHA…), with ticker and issuer |
 | `get_funds` | Fund directory: issuer, fee, listing date, current net assets (AUM) and coins held |
 | `get_weekly_analytics` | 7-day totals per asset: net flow, average day, positive/negative day counts |
+| `get_wsmi_index` | Wall Street Money Index (0–100) across spot ETFs (50%), stablecoins (30%) and tokenized assets (20%), with each channel's index and the last 30 days |
 | `get_cefi_index` | Composite CEFI index (0–100, 50 = zero net flow) with its flow, trend and breadth components |
 | `get_prices` | Spot price and 24h change for every tracked asset |
 | `get_etf_holdings` | Coins held by the US spot ETFs of each asset, reported or estimated, as a share of circulating supply, with 7- and 30-day changes |
@@ -75,8 +77,13 @@ endpoint.
 | `get_issuer_revenue` | Sponsor fee revenue of every fund and issuer: net assets times the fee charged today, with fee waivers applied |
 | `get_staking` | Staking in each fund from SEC filings: status, share staked, net yield, providers and how rewards are paid |
 | `get_cost_basis` | Average entry price of ETF holders per asset, unrealised P&L and days in a row above or below entry |
+| `get_stablecoins` | Stablecoins: circulating supply, USD value and 7/30-day net flows per coin, totals per chain, and total value per day for the last 30 days |
+| `get_rwa_overview` | Tokenized real-world assets by segment (treasuries, gold, stocks, credit…): value, 1/7/30-day flows, top issuers and biggest movers |
+| `get_rwa_flows` | Daily net flow of tokenized assets by segment, with mint and burn, up to the last 30 days |
+| `get_rwa_products` | The 25 largest tokenized products, optionally for one segment or issuer: value, flows, holders and chains |
 
-History reaches back 30 days, in the tools and in the
+ETF flows are net US$ millions; stablecoin and RWA amounts are whole US dollars.
+History reaches back 30 days, in the tools and in the free tier of the
 [REST API](https://cryptoetf.today/en/api) alike. Longer history is on
 [cryptoetf.today](https://cryptoetf.today).
 
@@ -86,6 +93,8 @@ History reaches back 30 days, in the tools and in the
 - "Compare BTC and ETH ETF flows over the past month"
 - "Which asset had the strongest week of inflows?"
 - "Is the CEFI index bullish right now?"
+- "How much USDT and USDC is in circulation, and is it growing?"
+- "Which tokenized treasury funds are the largest?"
 
 ## Configuration
 

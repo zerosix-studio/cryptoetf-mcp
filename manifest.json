@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "cryptoetf",
   "display_name": "CryptoETF",
-  "version": "1.0.14",
-  "description": "Live spot crypto ETF flows for 16 assets and every fund behind them, the CEFI sentiment index and spot prices.",
-  "long_description": "Daily net flows for every US-listed spot crypto ETF complex — BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX and ZEC — broken down fund by fund, plus the composite CEFI sentiment index and live coin prices. Figures are net USD millions taken from the issuers' own daily reports; for the eleven smaller complexes, where no market-wide aggregator exists, they are computed from each issuer's fund pages. The extension is a zero-dependency stdio bridge to the hosted endpoint at mcp.cryptoetf.today — no API key and no account are required.",
+  "version": "1.0.15",
+  "description": "Live spot crypto ETF flows for 16 assets and every fund behind them, the Wall Street Money Index (WSMI), the CEFI sentiment index, spot prices, stablecoins and tokenized real-world assets.",
+  "long_description": "Daily net flows for every US-listed spot crypto ETF complex — BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX and ZEC — broken down fund by fund, plus the composite CEFI sentiment index and live coin prices. Also stablecoin supply and flows and the tokenized real-world asset market (treasuries, gold, stocks, credit) by segment, issuer and product, in whole US dollars. Figures are net USD millions taken from the issuers' own daily reports; for the eleven smaller complexes, where no market-wide aggregator exists, they are computed from each issuer's fund pages. The extension is a zero-dependency stdio bridge to the hosted endpoint at mcp.cryptoetf.today — no API key and no account are required.",
   "author": {
     "name": "sly13",
     "url": "https://github.com/sly13"
@@ -18,14 +18,26 @@
     "url": "https://github.com/zerosix-studio/cryptoetf-mcp"
   },
   "license": "MIT",
-  "keywords": ["crypto", "etf", "bitcoin", "finance", "market-data"],
-  "privacy_policies": ["https://cryptoetf.today/en/privacy"],
+  "keywords": [
+    "crypto",
+    "etf",
+    "bitcoin",
+    "finance",
+    "market-data",
+    "stablecoins",
+    "rwa"
+  ],
+  "privacy_policies": [
+    "https://cryptoetf.today/en/privacy"
+  ],
   "server": {
     "type": "node",
     "entry_point": "bin/cli.mjs",
     "mcp_config": {
       "command": "node",
-      "args": ["${__dirname}/bin/cli.mjs"]
+      "args": [
+        "${__dirname}/bin/cli.mjs"
+      ]
     }
   },
   "tools": [
@@ -48,6 +60,10 @@
     {
       "name": "get_weekly_analytics",
       "description": "7-day aggregated flow analytics per asset: total, daily average, positive/negative day counts."
+    },
+    {
+      "name": "get_wsmi_index",
+      "description": "Wall Street Money Index (0–100) across spot crypto ETFs (50%), stablecoins (30%) and tokenized assets (20%), with each channel's index, change, week and month ago, and the last 30 days."
     },
     {
       "name": "get_cefi_index",
@@ -76,6 +92,22 @@
     {
       "name": "get_cost_basis",
       "description": "Average entry price of ETF holders per asset, unrealised P&L and days in a row above or below entry."
+    },
+    {
+      "name": "get_stablecoins",
+      "description": "Stablecoins: circulating supply, USD value and 7/30-day net flows per coin, totals per chain, and total value per day for the last 30 days."
+    },
+    {
+      "name": "get_rwa_overview",
+      "description": "Tokenized real-world assets by segment (treasuries, gold, stocks, credit…): value, 1/7/30-day flows, top issuers and biggest movers."
+    },
+    {
+      "name": "get_rwa_flows",
+      "description": "Daily net flow of tokenized assets by segment, with mint and burn, up to the last 30 days."
+    },
+    {
+      "name": "get_rwa_products",
+      "description": "The 25 largest tokenized products, optionally for one segment or issuer: value, flows, holders and chains."
     }
   ],
   "tools_generated": false,
