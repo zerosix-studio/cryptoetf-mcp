@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "cryptoetf",
   "display_name": "CryptoETF",
-  "version": "1.0.15",
-  "description": "Live spot crypto ETF flows for 16 assets and every fund behind them, the Wall Street Money Index (WSMI), the CEFI sentiment index, spot prices, stablecoins and tokenized real-world assets.",
-  "long_description": "Daily net flows for every US-listed spot crypto ETF complex — BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX and ZEC — broken down fund by fund, plus the composite CEFI sentiment index and live coin prices. Also stablecoin supply and flows and the tokenized real-world asset market (treasuries, gold, stocks, credit) by segment, issuer and product, in whole US dollars. Figures are net USD millions taken from the issuers' own daily reports; for the eleven smaller complexes, where no market-wide aggregator exists, they are computed from each issuer's fund pages. The extension is a zero-dependency stdio bridge to the hosted endpoint at mcp.cryptoetf.today — no API key and no account are required.",
+  "version": "1.0.16",
+  "description": "Live spot crypto ETF flows for 17 assets and every fund behind them, the Wall Street Money Index (WSMI), the CEFI sentiment index, spot prices, stablecoins and tokenized real-world assets.",
+  "long_description": "Daily net flows for every US-listed spot crypto ETF complex — BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX, ZEC and INJ — broken down fund by fund, plus the composite CEFI sentiment index and live coin prices. Also stablecoin supply and flows and the tokenized real-world asset market (treasuries, gold, stocks, credit) by segment, issuer and product, in whole US dollars. Figures are net USD millions taken from the issuers' own daily reports; for the twelve smaller complexes, where no market-wide aggregator exists, they are computed from each issuer's fund pages. The extension is a zero-dependency stdio bridge to the hosted endpoint at mcp.cryptoetf.today — no API key and no account are required.",
   "author": {
     "name": "sly13",
     "url": "https://github.com/sly13"
@@ -43,7 +43,7 @@
   "tools": [
     {
       "name": "get_flows_summary",
-      "description": "Latest-day net ETF inflow/outflow in USD millions for all 16 tracked assets."
+      "description": "Latest-day net ETF inflow/outflow in USD millions for all 17 tracked assets."
     },
     {
       "name": "get_asset_flows",

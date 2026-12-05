@@ -1,7 +1,7 @@
 {
   "name": "@zerosix-studio/cryptoetf-mcp",
-  "version": "1.0.15",
-  "description": "CryptoETF MCP — live spot crypto ETF flow data for AI agents: daily net flows for 16 assets (BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX, ZEC) and every fund behind them, the Wall Street Money Index (WSMI) and CEFI sentiment index, spot prices, stablecoins and tokenized real-world assets (RWA). Zero-dependency stdio bridge to the hosted Streamable HTTP endpoint.",
+  "version": "1.0.16",
+  "description": "CryptoETF MCP — live spot crypto ETF flow data for AI agents: daily net flows for 17 assets (BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB, DOT, SUI, NEAR, TRX, ZEC, INJ) and every fund behind them, the Wall Street Money Index (WSMI) and CEFI sentiment index, spot prices, stablecoins and tokenized real-world assets (RWA). Zero-dependency stdio bridge to the hosted Streamable HTTP endpoint.",
   "keywords": [
     "mcp",
     "mcp-server",

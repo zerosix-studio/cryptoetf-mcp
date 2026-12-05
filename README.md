@@ -10,9 +10,9 @@ spot crypto ETF complex and every fund in it, fund AUM, the CEFI sentiment index
 stablecoins and tokenized real-world assets (treasuries, gold, stocks, credit) — for
 Claude, Cursor, Codex, Gemini CLI and any other MCP-capable agent.
 
-Sixteen assets: **BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB,
-DOT, SUI, NEAR, TRX, ZEC**. Flow figures are net USD millions, sourced from the issuers' own
-daily reports; for the eleven smaller complexes there is no market-wide
+Seventeen assets: **BTC, ETH, SOL, XRP, HYPE, DOGE, LINK, AVAX, HBAR, LTC, BNB,
+DOT, SUI, NEAR, TRX, ZEC, INJ**. Flow figures are net USD millions, sourced from the issuers' own
+daily reports; for the twelve smaller complexes there is no market-wide
 aggregator, so the numbers are computed from each issuer's fund pages.
 
 **You probably don't need to install anything.** The server is hosted, and every
@@ -64,7 +64,7 @@ endpoint.
 
 | Tool | What it returns |
 |---|---|
-| `get_flows_summary` | Latest-day net flow for all 16 assets, with the date each figure belongs to |
+| `get_flows_summary` | Latest-day net flow for all 17 assets, with the date each figure belongs to |
 | `get_asset_flows` | Daily net flow history for one asset over the last 30 days |
 | `get_fund_flows` | The same 30 days for one asset, fund by fund (IBIT, FBTC, ETHA…), with ticker and issuer |
 | `get_funds` | Fund directory: issuer, fee, listing date, current net assets (AUM) and coins held |
