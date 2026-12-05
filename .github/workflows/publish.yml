@@ -27,8 +27,12 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           registry-url: https://registry.npmjs.org
+
+      # npm trusts this workflow over OIDC (trusted publishing): no npm token is
+      # stored in the repository. That needs a recent npm, newer than the bundled one.
+      - run: npm install -g npm@latest
 
       - name: Check the bridge starts and reaches the server
         run: |
@@ -57,8 +61,6 @@ jobs:
       - name: Publish to npm
         if: steps.check_npm.outputs.already == 'false'
         run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # The same tarball into GitHub's registry. Installing from it is awkward —
       # it asks for authentication even for a public package — but this publish
